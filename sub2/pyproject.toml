@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wikistats"
+version = "0.1.0"
+description = "Статистика по тексту, хранится в подпапке sub2 GitHub Wiki"
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[tool.setuptools]
+# Модуль лежит прямо в корне папки sub2. Ключ называется py-modules,
+# `modules` схемой tool.setuptools не предусмотрен и ломает сборку.
+py-modules = ["wikistats"]
