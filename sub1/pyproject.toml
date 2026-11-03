@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mywikimodule"
+version = "0.1.0"
+description = "Тестовый модуль, хранящийся в подпапке GitHub Wiki"
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[tool.setuptools]
+# Указываем setuptools, что файл модуля лежит прямо в корне папки sub1
+modules = ["mywikimodule"]
