@@ -14,5 +14,8 @@ classifiers = [
 dependencies = []
 
 [tool.setuptools]
-# Указываем setuptools, что файл модуля лежит прямо в корне папки sub1
-modules = ["mywikimodule"]
+# Указываем setuptools, что файл модуля лежит прямо в корне папки sub1.
+# Ключ называется py-modules: `modules` не входит в схему tool.setuptools
+# и приводит к ошибке "configuration error: tool.setuptools must not
+# contain {'modules'} properties" при сборке.
+py-modules = ["mywikimodule"]
